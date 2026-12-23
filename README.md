@@ -4,7 +4,8 @@ Free Divi 5 sections and single pages from [Wemplates](https://www.wemplates.com
 **CC0 1.0 (public domain)**. Use them for anything, commercial or not, on any number of sites. Change them, share
 them, sell your work with them. No credit needed, no sign-up, no email, no catch. Free, forever.
 
-**[⬇ Download the latest release](../../releases/latest)** — the layouts are attached to each release as zip files.
+**[⬇ Browse all releases](../../releases)** — the layouts are attached to each release as zip files. New here? Start with
+**[v1.0](../../releases/tag/v1.0)**: 97 sections and 6 full pages.
 
 **[👁 See every layout live](https://demo.wemplates.com)** — the full catalogue of the Divi 5 layouts, on
 demo.wemplates.com.
@@ -12,12 +13,14 @@ demo.wemplates.com.
 **Official downloads:** this GitHub (free) and our Gumroad page (the bundle), nowhere else. Anyone may share these,
 but copies from anywhere else may have been altered, and Wemplates isn't responsible for problems caused by them.
 
-## What's in the latest release
+## What's been released
 
-| Download | What |
-| --- | --- |
-| `Wemplates-Divi5-Sections-Static-v1.0.zip` | 97 section designs: 19 headers and 57 heroes (grown out of the Wemplates Wireframe UI Kit), and features, services, testimonials, teams, pricing, portfolio and blog (loop) sections. Light and dark. |
-| `Wemplates-Divi5-Pages-Static-v1.0.zip` | 6 single pages: Coming Soon, Grids, MED, Square, Calluric, Perfect Space. Divi 5 rebuilds of classic Wemplates layouts. MED and Perfect Space in light and dark, Grids and Square mixed, Calluric light, Coming Soon dark. |
+Each release holds only what's new in it, so nothing is repeated.
+
+| Release | Download | What |
+| --- | --- | --- |
+| [v1.0](../../releases/tag/v1.0) | `Wemplates-Divi5-Sections-Static-v1.0.zip` | 97 section designs: 19 headers and 57 heroes (grown out of the Wemplates Wireframe UI Kit), and features, services, testimonials, teams, pricing, portfolio and blog (loop) sections. Light and dark. |
+| [v1.0](../../releases/tag/v1.0) | `Wemplates-Divi5-Pages-Static-v1.0.zip` | 6 single pages: Coming Soon, Grids, MED, Square, Calluric, Perfect Space. Divi 5 rebuilds of classic Wemplates layouts. MED and Perfect Space in light and dark, Grids and Square mixed, Calluric light, Coming Soon dark. |
 
 Each zip has a folder per collection: one `.json` per colour style, and a `screenshots` folder with a desktop
 picture of every design. **Watch** this repository (top right → Watch → Custom → Releases) to hear about new
@@ -25,7 +28,7 @@ releases.
 
 ## Installing
 
-1. Download a zip from the [latest release](../../releases/latest) and unzip it.
+1. Download a zip from [Releases](../../releases) and unzip it.
 2. In WordPress: **Divi → Divi Library → Import & Export → Import**, and pick a `.json`.
 3. On any page, load it with **Load From Library → Your Saved Layouts**. Keep the sections you want.
 
