@@ -14,7 +14,7 @@ A screenshot helps more than a description.
 
 ## Suggestions
 
-Ideas and requests are welcome as issues. No promises, but we do read them.
+Ideas and requests are welcome in Discussions, under Ideas. No promises, but we do read them.
 
 ## Show and tell
 
