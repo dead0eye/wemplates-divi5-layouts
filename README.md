@@ -22,6 +22,11 @@ Each release holds only what's new in it, so nothing is repeated.
 | [v1.0](../../releases/tag/v1.0) | `Wemplates-Divi5-Sections-Static-v1.0.zip` | 97 section designs: 19 headers and 57 heroes (grown out of the Wemplates Wireframe UI Kit), and features, services, testimonials, teams, pricing, portfolio and blog (loop) sections. Light and dark. |
 | [v1.0](../../releases/tag/v1.0) | `Wemplates-Divi5-Pages-Static-v1.0.zip` | 6 single pages: Coming Soon, Grids, MED, Square, Calluric, Perfect Space. Divi 5 rebuilds of classic Wemplates layouts. MED and Perfect Space in light and dark, Grids and Square mixed, Calluric light, Coming Soon dark. |
 
+**See them live:**
+
+- **Sections:** Headers ([light](https://demo.wemplates.com/headers-light/), [dark](https://demo.wemplates.com/headers-dark/)) · Heroes ([light](https://demo.wemplates.com/heroes-light/), [dark](https://demo.wemplates.com/heroes-dark/), [overlay](https://demo.wemplates.com/heroes-overlay/)) · Features, services, testimonials, teams, pricing, portfolio and blog ([light](https://demo.wemplates.com/content-sections-light/), [dark](https://demo.wemplates.com/content-sections-dark/))
+- **Single pages:** [Calluric](https://demo.wemplates.com/calluric-light-2/) · [Coming Soon](https://demo.wemplates.com/coming-soon-dark-2/) · [Grids](https://demo.wemplates.com/grids-dark-light/) · [MED](https://demo.wemplates.com/med-dark-light/) · [Perfect Space](https://demo.wemplates.com/perfect-space-dark-light/) · [Square](https://demo.wemplates.com/square-dark-light/)
+
 Each zip has a folder per collection: one `.json` per colour style, and a `screenshots` folder with a desktop
 picture of every design. **Watch** this repository (top right → Watch → Custom → Releases) to hear about new
 releases.
