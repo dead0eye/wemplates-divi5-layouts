@@ -54,7 +54,7 @@ zip. Requires **WordPress with Divi 5**. Divi isn't included.
 ## Licence
 
 [CC0 1.0](LICENSE): the layouts are in the public domain. Credit is never required, but always appreciated: a link
-to wemplates.com helps more people find free layouts. The Wemplates name and logo are not part of the dedication: the logo, the hello@wemplates.com email and the
+to wemplates.com helps more people find free layouts. The Wemplates name and logo are not part of the dedication: the logo, the `hello@wemplates.com` email and the
 "© Wemplates" footer line are placeholders, to replace with your own.
 
 ## Want them in one download?
